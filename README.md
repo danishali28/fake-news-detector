@@ -7,17 +7,16 @@ A system that uses NLP and ML to classify news articles as Real or Fake, with a 
 ## Screenshots
 
 ### Home
-![Home page](screenshots/home.png)
+![Home page](screenshots/home.PNG)
 
 ### Real news prediction
-![Real news result](screenshots/real-result.png)
+![Real news result](screenshots/real-result.PNG)
 
 ### Fake news prediction
-![Fake news result](screenshots/fake-result.png)
+![Fake news result](screenshots/fake-result.PNG)
 
 ### Guard against non-news text
-![Warning for non-news input](screenshots/guard-warning.png)
-
+![Warning for non-news input](screenshots/guard-warning.PNG)
 ## How it works
 
 1. **Data:** ISOT Fake and Real News Dataset from Kaggle (about 44,000 articles).
